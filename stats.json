@@ -1,43 +1,43 @@
 {
   "vless": {
-    "raw_count": 85697,
-    "final_count": 85697,
+    "raw_count": 84843,
+    "final_count": 84843,
     "health_sample": {
       "sampled": 300,
-      "alive": 206,
-      "percent": 68.66666666666667
+      "alive": 223,
+      "percent": 74.33333333333333
     }
   },
   "reality": {
-    "raw_count": 61874,
-    "final_count": 61874,
+    "raw_count": 61906,
+    "final_count": 61906,
     "health_sample": {
       "sampled": 300,
-      "alive": 135,
-      "percent": 45.0
+      "alive": 121,
+      "percent": 40.33333333333333
     }
   },
   "vmess": {
-    "raw_count": 48120,
-    "final_count": 48120,
+    "raw_count": 48464,
+    "final_count": 48464,
     "health_sample": {
       "sampled": 300,
-      "alive": 73,
-      "percent": 24.333333333333336
+      "alive": 76,
+      "percent": 25.333333333333336
     }
   },
   "trojan": {
-    "raw_count": 22447,
-    "final_count": 22447,
+    "raw_count": 22435,
+    "final_count": 22435,
     "health_sample": {
       "sampled": 300,
-      "alive": 142,
-      "percent": 47.333333333333336
+      "alive": 147,
+      "percent": 49.0
     }
   },
   "hysteria2": {
-    "raw_count": 2538,
-    "final_count": 2538,
+    "raw_count": 2567,
+    "final_count": 2567,
     "health_sample": {
       "sampled": 0,
       "alive": 0,
@@ -45,26 +45,26 @@
     }
   },
   "shadowsocks": {
-    "raw_count": 53191,
-    "final_count": 53191,
+    "raw_count": 53162,
+    "final_count": 53162,
     "health_sample": {
       "sampled": 300,
-      "alive": 114,
-      "percent": 38.0
+      "alive": 104,
+      "percent": 34.66666666666667
     }
   },
   "socks": {
-    "raw_count": 17912,
-    "final_count": 17912,
+    "raw_count": 17175,
+    "final_count": 17175,
     "health_sample": {
       "sampled": 300,
-      "alive": 51,
-      "percent": 17.0
+      "alive": 65,
+      "percent": 21.666666666666668
     }
   },
   "wireguard": {
-    "raw_count": 23,
-    "final_count": 23,
+    "raw_count": 19,
+    "final_count": 19,
     "health_sample": {
       "sampled": 0,
       "alive": 0,
@@ -72,10 +72,10 @@
     }
   },
   "summary": {
-    "total_configs": 291802,
+    "total_configs": 290571,
     "total_sources": 370,
-    "execution_time_sec": 704.712791413,
-    "timestamp": "2026-12-21 13:59:31 UTC",
+    "execution_time_sec": 731.663715915,
+    "timestamp": "2026-12-22 00:06:53 UTC",
     "successful_sources": 278,
     "failed_sources": 88
   }
