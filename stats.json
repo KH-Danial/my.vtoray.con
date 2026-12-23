@@ -1,43 +1,43 @@
 {
   "vless": {
-    "raw_count": 84327,
-    "final_count": 84327,
+    "raw_count": 85084,
+    "final_count": 85084,
     "health_sample": {
       "sampled": 300,
-      "alive": 198,
-      "percent": 66.0
+      "alive": 206,
+      "percent": 68.66666666666667
     }
   },
   "reality": {
-    "raw_count": 62243,
-    "final_count": 62243,
+    "raw_count": 62620,
+    "final_count": 62620,
     "health_sample": {
       "sampled": 300,
-      "alive": 135,
-      "percent": 45.0
+      "alive": 146,
+      "percent": 48.66666666666667
     }
   },
   "vmess": {
-    "raw_count": 47863,
-    "final_count": 47863,
+    "raw_count": 48513,
+    "final_count": 48513,
     "health_sample": {
       "sampled": 300,
-      "alive": 80,
-      "percent": 26.666666666666668
+      "alive": 86,
+      "percent": 28.666666666666668
     }
   },
   "trojan": {
-    "raw_count": 22775,
-    "final_count": 22775,
+    "raw_count": 23061,
+    "final_count": 23061,
     "health_sample": {
       "sampled": 300,
-      "alive": 163,
-      "percent": 54.333333333333336
+      "alive": 147,
+      "percent": 49.0
     }
   },
   "hysteria2": {
-    "raw_count": 2515,
-    "final_count": 2515,
+    "raw_count": 2533,
+    "final_count": 2533,
     "health_sample": {
       "sampled": 0,
       "alive": 0,
@@ -45,21 +45,21 @@
     }
   },
   "shadowsocks": {
-    "raw_count": 58330,
-    "final_count": 58330,
+    "raw_count": 58601,
+    "final_count": 58601,
     "health_sample": {
       "sampled": 300,
-      "alive": 128,
-      "percent": 42.66666666666667
+      "alive": 122,
+      "percent": 40.666666666666664
     }
   },
   "socks": {
-    "raw_count": 17868,
-    "final_count": 17868,
+    "raw_count": 16829,
+    "final_count": 16829,
     "health_sample": {
       "sampled": 300,
-      "alive": 68,
-      "percent": 22.666666666666664
+      "alive": 71,
+      "percent": 23.666666666666668
     }
   },
   "wireguard": {
@@ -72,11 +72,11 @@
     }
   },
   "summary": {
-    "total_configs": 295940,
+    "total_configs": 297260,
     "total_sources": 370,
-    "execution_time_sec": 677.065443004,
-    "timestamp": "2026-12-23 13:03:34 UTC",
-    "successful_sources": 275,
-    "failed_sources": 91
+    "execution_time_sec": 736.061553376,
+    "timestamp": "2026-12-23 22:37:11 UTC",
+    "successful_sources": 274,
+    "failed_sources": 92
   }
 }
