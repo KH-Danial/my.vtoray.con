@@ -1,43 +1,43 @@
 {
   "vless": {
-    "raw_count": 71457,
-    "final_count": 71457,
+    "raw_count": 85879,
+    "final_count": 85879,
     "health_sample": {
       "sampled": 300,
-      "alive": 188,
-      "percent": 62.66666666666667
+      "alive": 198,
+      "percent": 66.0
     }
   },
   "reality": {
-    "raw_count": 49433,
-    "final_count": 49433,
+    "raw_count": 63820,
+    "final_count": 63820,
     "health_sample": {
       "sampled": 300,
-      "alive": 135,
-      "percent": 45.0
+      "alive": 144,
+      "percent": 48.0
     }
   },
   "vmess": {
-    "raw_count": 30591,
-    "final_count": 30591,
+    "raw_count": 35757,
+    "final_count": 35757,
     "health_sample": {
       "sampled": 300,
-      "alive": 83,
-      "percent": 27.666666666666668
+      "alive": 92,
+      "percent": 30.666666666666664
     }
   },
   "trojan": {
-    "raw_count": 19124,
-    "final_count": 19124,
+    "raw_count": 22238,
+    "final_count": 22238,
     "health_sample": {
       "sampled": 300,
-      "alive": 125,
-      "percent": 41.66666666666667
+      "alive": 159,
+      "percent": 53.0
     }
   },
   "hysteria2": {
-    "raw_count": 1975,
-    "final_count": 1975,
+    "raw_count": 2369,
+    "final_count": 2369,
     "health_sample": {
       "sampled": 0,
       "alive": 0,
@@ -45,26 +45,26 @@
     }
   },
   "shadowsocks": {
-    "raw_count": 47083,
-    "final_count": 47083,
+    "raw_count": 55927,
+    "final_count": 55927,
     "health_sample": {
       "sampled": 300,
-      "alive": 101,
-      "percent": 33.666666666666664
+      "alive": 111,
+      "percent": 37.0
     }
   },
   "socks": {
-    "raw_count": 17363,
-    "final_count": 17363,
+    "raw_count": 17305,
+    "final_count": 17305,
     "health_sample": {
       "sampled": 300,
-      "alive": 52,
-      "percent": 17.333333333333336
+      "alive": 56,
+      "percent": 18.666666666666668
     }
   },
   "wireguard": {
-    "raw_count": 3,
-    "final_count": 3,
+    "raw_count": 19,
+    "final_count": 19,
     "health_sample": {
       "sampled": 0,
       "alive": 0,
@@ -72,11 +72,11 @@
     }
   },
   "summary": {
-    "total_configs": 237029,
+    "total_configs": 283314,
     "total_sources": 370,
-    "execution_time_sec": 778.515987315,
-    "timestamp": "2026-12-26 04:00:47 UTC",
-    "successful_sources": 229,
-    "failed_sources": 137
+    "execution_time_sec": 706.99711372,
+    "timestamp": "2026-12-26 12:17:56 UTC",
+    "successful_sources": 275,
+    "failed_sources": 91
   }
 }
