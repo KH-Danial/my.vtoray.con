@@ -1,43 +1,43 @@
 {
   "vless": {
-    "raw_count": 87166,
-    "final_count": 87166,
+    "raw_count": 88570,
+    "final_count": 88570,
     "health_sample": {
       "sampled": 300,
-      "alive": 209,
-      "percent": 69.66666666666667
+      "alive": 222,
+      "percent": 74.0
     }
   },
   "reality": {
-    "raw_count": 65047,
-    "final_count": 65047,
+    "raw_count": 66606,
+    "final_count": 66606,
     "health_sample": {
       "sampled": 300,
-      "alive": 131,
-      "percent": 43.666666666666664
+      "alive": 154,
+      "percent": 51.33333333333333
     }
   },
   "vmess": {
-    "raw_count": 31226,
-    "final_count": 31226,
+    "raw_count": 35366,
+    "final_count": 35366,
     "health_sample": {
       "sampled": 300,
-      "alive": 65,
-      "percent": 21.666666666666668
+      "alive": 90,
+      "percent": 30.0
     }
   },
   "trojan": {
-    "raw_count": 20884,
-    "final_count": 20884,
+    "raw_count": 20915,
+    "final_count": 20915,
     "health_sample": {
       "sampled": 300,
-      "alive": 139,
-      "percent": 46.33333333333333
+      "alive": 160,
+      "percent": 53.333333333333336
     }
   },
   "hysteria2": {
-    "raw_count": 2537,
-    "final_count": 2537,
+    "raw_count": 2511,
+    "final_count": 2511,
     "health_sample": {
       "sampled": 0,
       "alive": 0,
@@ -45,17 +45,17 @@
     }
   },
   "shadowsocks": {
-    "raw_count": 54009,
-    "final_count": 54009,
+    "raw_count": 54895,
+    "final_count": 54895,
     "health_sample": {
       "sampled": 300,
-      "alive": 129,
-      "percent": 43.0
+      "alive": 115,
+      "percent": 38.333333333333336
     }
   },
   "socks": {
-    "raw_count": 16724,
-    "final_count": 16724,
+    "raw_count": 15491,
+    "final_count": 15491,
     "health_sample": {
       "sampled": 300,
       "alive": 59,
@@ -72,11 +72,11 @@
     }
   },
   "summary": {
-    "total_configs": 277614,
+    "total_configs": 284375,
     "total_sources": 370,
-    "execution_time_sec": 719.127366575,
-    "timestamp": "2026-12-29 01:34:13 UTC",
-    "successful_sources": 273,
-    "failed_sources": 93
+    "execution_time_sec": 654.953221766,
+    "timestamp": "2026-12-29 14:23:22 UTC",
+    "successful_sources": 277,
+    "failed_sources": 89
   }
 }
