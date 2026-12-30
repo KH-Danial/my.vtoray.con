@@ -1,7 +1,7 @@
 {
   "vless": {
-    "raw_count": 89082,
-    "final_count": 89082,
+    "raw_count": 87183,
+    "final_count": 87183,
     "health_sample": {
       "sampled": 300,
       "alive": 210,
@@ -9,30 +9,30 @@
     }
   },
   "reality": {
-    "raw_count": 67888,
-    "final_count": 67888,
+    "raw_count": 65954,
+    "final_count": 65954,
     "health_sample": {
       "sampled": 300,
-      "alive": 155,
-      "percent": 51.66666666666667
+      "alive": 145,
+      "percent": 48.333333333333336
     }
   },
   "vmess": {
-    "raw_count": 36730,
-    "final_count": 36730,
+    "raw_count": 37332,
+    "final_count": 37332,
     "health_sample": {
       "sampled": 300,
-      "alive": 98,
-      "percent": 32.666666666666664
+      "alive": 105,
+      "percent": 35.0
     }
   },
   "trojan": {
-    "raw_count": 20906,
-    "final_count": 20906,
+    "raw_count": 20732,
+    "final_count": 20732,
     "health_sample": {
       "sampled": 300,
-      "alive": 140,
-      "percent": 46.666666666666664
+      "alive": 143,
+      "percent": 47.66666666666667
     }
   },
   "hysteria2": {
@@ -45,21 +45,21 @@
     }
   },
   "shadowsocks": {
-    "raw_count": 55095,
-    "final_count": 55095,
+    "raw_count": 54745,
+    "final_count": 54745,
     "health_sample": {
       "sampled": 300,
-      "alive": 133,
-      "percent": 44.333333333333336
+      "alive": 117,
+      "percent": 39.0
     }
   },
   "socks": {
-    "raw_count": 7312,
-    "final_count": 7312,
+    "raw_count": 17335,
+    "final_count": 17335,
     "health_sample": {
       "sampled": 300,
-      "alive": 143,
-      "percent": 47.66666666666667
+      "alive": 60,
+      "percent": 20.0
     }
   },
   "wireguard": {
@@ -72,10 +72,10 @@
     }
   },
   "summary": {
-    "total_configs": 279533,
+    "total_configs": 285801,
     "total_sources": 370,
-    "execution_time_sec": 633.501649595,
-    "timestamp": "2026-12-30 04:16:59 UTC",
+    "execution_time_sec": 707.551181016,
+    "timestamp": "2026-12-30 13:35:07 UTC",
     "successful_sources": 278,
     "failed_sources": 88
   }
