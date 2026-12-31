@@ -1,26 +1,26 @@
 {
-  "last_update": "2026-12-31T04:28:23.819138+00:00",
+  "last_update": "2026-12-31T13:50:33.763882+00:00",
   "protocols": {
     "hysteria2": {
       "files": [
         {
           "name": "hysteria2.txt",
           "path": "config/hysteria2/hysteria2.txt",
-          "size_bytes": 540236,
+          "size_bytes": 540808,
           "config_count": 1,
           "parts": 1,
           "protocol": "hysteria2"
         }
       ],
       "total_configs": 1,
-      "total_size_bytes": 540236
+      "total_size_bytes": 540808
     },
     "reality": {
       "files": [
         {
           "name": "reality_12.txt",
           "path": "config/reality/reality_12.txt",
-          "size_bytes": 1655760,
+          "size_bytes": 1632292,
           "config_count": 1,
           "parts": 12,
           "protocol": "reality"
@@ -28,15 +28,23 @@
         {
           "name": "reality_1.txt",
           "path": "config/reality/reality_1.txt",
-          "size_bytes": 1638580,
+          "size_bytes": 1663260,
           "config_count": 1,
           "parts": 1,
           "protocol": "reality"
         },
         {
+          "name": "reality_18.txt",
+          "path": "config/reality/reality_18.txt",
+          "size_bytes": 96184,
+          "config_count": 1,
+          "parts": 18,
+          "protocol": "reality"
+        },
+        {
           "name": "reality_16.txt",
           "path": "config/reality/reality_16.txt",
-          "size_bytes": 1687648,
+          "size_bytes": 1608652,
           "config_count": 1,
           "parts": 16,
           "protocol": "reality"
@@ -44,7 +52,7 @@
         {
           "name": "reality_15.txt",
           "path": "config/reality/reality_15.txt",
-          "size_bytes": 1617220,
+          "size_bytes": 1640712,
           "config_count": 1,
           "parts": 15,
           "protocol": "reality"
@@ -52,7 +60,7 @@
         {
           "name": "reality_8.txt",
           "path": "config/reality/reality_8.txt",
-          "size_bytes": 1523680,
+          "size_bytes": 1530612,
           "config_count": 1,
           "parts": 8,
           "protocol": "reality"
@@ -60,7 +68,7 @@
         {
           "name": "reality_11.txt",
           "path": "config/reality/reality_11.txt",
-          "size_bytes": 1690256,
+          "size_bytes": 1697280,
           "config_count": 1,
           "parts": 11,
           "protocol": "reality"
@@ -68,7 +76,7 @@
         {
           "name": "reality_3.txt",
           "path": "config/reality/reality_3.txt",
-          "size_bytes": 1744468,
+          "size_bytes": 1742608,
           "config_count": 1,
           "parts": 3,
           "protocol": "reality"
@@ -76,7 +84,7 @@
         {
           "name": "reality_6.txt",
           "path": "config/reality/reality_6.txt",
-          "size_bytes": 1604748,
+          "size_bytes": 1613356,
           "config_count": 1,
           "parts": 6,
           "protocol": "reality"
@@ -84,7 +92,7 @@
         {
           "name": "reality_2.txt",
           "path": "config/reality/reality_2.txt",
-          "size_bytes": 1652368,
+          "size_bytes": 1642008,
           "config_count": 1,
           "parts": 2,
           "protocol": "reality"
@@ -92,7 +100,7 @@
         {
           "name": "reality_10.txt",
           "path": "config/reality/reality_10.txt",
-          "size_bytes": 1604088,
+          "size_bytes": 1592032,
           "config_count": 1,
           "parts": 10,
           "protocol": "reality"
@@ -100,7 +108,7 @@
         {
           "name": "reality_13.txt",
           "path": "config/reality/reality_13.txt",
-          "size_bytes": 1626068,
+          "size_bytes": 1631040,
           "config_count": 1,
           "parts": 13,
           "protocol": "reality"
@@ -108,7 +116,7 @@
         {
           "name": "reality_5.txt",
           "path": "config/reality/reality_5.txt",
-          "size_bytes": 1637384,
+          "size_bytes": 1621300,
           "config_count": 1,
           "parts": 5,
           "protocol": "reality"
@@ -116,7 +124,7 @@
         {
           "name": "reality_4.txt",
           "path": "config/reality/reality_4.txt",
-          "size_bytes": 1620420,
+          "size_bytes": 1652032,
           "config_count": 1,
           "parts": 4,
           "protocol": "reality"
@@ -124,7 +132,7 @@
         {
           "name": "reality_7.txt",
           "path": "config/reality/reality_7.txt",
-          "size_bytes": 1519348,
+          "size_bytes": 1512132,
           "config_count": 1,
           "parts": 7,
           "protocol": "reality"
@@ -132,7 +140,7 @@
         {
           "name": "reality_17.txt",
           "path": "config/reality/reality_17.txt",
-          "size_bytes": 1545228,
+          "size_bytes": 1775044,
           "config_count": 1,
           "parts": 17,
           "protocol": "reality"
@@ -140,7 +148,7 @@
         {
           "name": "reality_9.txt",
           "path": "config/reality/reality_9.txt",
-          "size_bytes": 1561244,
+          "size_bytes": 1563380,
           "config_count": 1,
           "parts": 9,
           "protocol": "reality"
@@ -148,67 +156,35 @@
         {
           "name": "reality_14.txt",
           "path": "config/reality/reality_14.txt",
-          "size_bytes": 1679924,
+          "size_bytes": 1650020,
           "config_count": 1,
           "parts": 14,
           "protocol": "reality"
         }
       ],
-      "total_configs": 17,
-      "total_size_bytes": 27608432
+      "total_configs": 18,
+      "total_size_bytes": 27863944
     },
     "socks": {
       "files": [
         {
-          "name": "socks_1.txt",
-          "path": "config/socks/socks_1.txt",
-          "size_bytes": 152932,
+          "name": "socks.txt",
+          "path": "config/socks/socks.txt",
+          "size_bytes": 105920,
           "config_count": 1,
           "parts": 1,
           "protocol": "socks"
-        },
-        {
-          "name": "socks_5.txt",
-          "path": "config/socks/socks_5.txt",
-          "size_bytes": 72768,
-          "config_count": 1,
-          "parts": 5,
-          "protocol": "socks"
-        },
-        {
-          "name": "socks_3.txt",
-          "path": "config/socks/socks_3.txt",
-          "size_bytes": 162660,
-          "config_count": 1,
-          "parts": 3,
-          "protocol": "socks"
-        },
-        {
-          "name": "socks_2.txt",
-          "path": "config/socks/socks_2.txt",
-          "size_bytes": 153192,
-          "config_count": 1,
-          "parts": 2,
-          "protocol": "socks"
-        },
-        {
-          "name": "socks_4.txt",
-          "path": "config/socks/socks_4.txt",
-          "size_bytes": 152652,
-          "config_count": 1,
-          "parts": 4,
-          "protocol": "socks"
         }
       ],
-      "total_configs": 5,
-      "total_size_bytes": 694204
+      "total_configs": 1,
+      "total_size_bytes": 105920
     },
     "ss": {
       "files": [
         {
           "name": "ss_12.txt",
           "path": "config/ss/ss_12.txt",
-          "size_bytes": 805736,
+          "size_bytes": 795688,
           "config_count": 1,
           "parts": 12,
           "protocol": "ss"
@@ -216,7 +192,7 @@
         {
           "name": "ss_3.txt",
           "path": "config/ss/ss_3.txt",
-          "size_bytes": 1125068,
+          "size_bytes": 1116304,
           "config_count": 1,
           "parts": 3,
           "protocol": "ss"
@@ -224,7 +200,7 @@
         {
           "name": "ss_13.txt",
           "path": "config/ss/ss_13.txt",
-          "size_bytes": 1328540,
+          "size_bytes": 802752,
           "config_count": 1,
           "parts": 13,
           "protocol": "ss"
@@ -232,7 +208,7 @@
         {
           "name": "ss_7.txt",
           "path": "config/ss/ss_7.txt",
-          "size_bytes": 757320,
+          "size_bytes": 774264,
           "config_count": 1,
           "parts": 7,
           "protocol": "ss"
@@ -240,7 +216,7 @@
         {
           "name": "ss_6.txt",
           "path": "config/ss/ss_6.txt",
-          "size_bytes": 788448,
+          "size_bytes": 790380,
           "config_count": 1,
           "parts": 6,
           "protocol": "ss"
@@ -248,7 +224,7 @@
         {
           "name": "ss_14.txt",
           "path": "config/ss/ss_14.txt",
-          "size_bytes": 1520656,
+          "size_bytes": 1336000,
           "config_count": 1,
           "parts": 14,
           "protocol": "ss"
@@ -256,15 +232,23 @@
         {
           "name": "ss_2.txt",
           "path": "config/ss/ss_2.txt",
-          "size_bytes": 1544020,
+          "size_bytes": 1550228,
           "config_count": 1,
           "parts": 2,
           "protocol": "ss"
         },
         {
+          "name": "ss_15.txt",
+          "path": "config/ss/ss_15.txt",
+          "size_bytes": 1455508,
+          "config_count": 1,
+          "parts": 15,
+          "protocol": "ss"
+        },
+        {
           "name": "ss_11.txt",
           "path": "config/ss/ss_11.txt",
-          "size_bytes": 807228,
+          "size_bytes": 854472,
           "config_count": 1,
           "parts": 11,
           "protocol": "ss"
@@ -272,7 +256,7 @@
         {
           "name": "ss_1.txt",
           "path": "config/ss/ss_1.txt",
-          "size_bytes": 1433384,
+          "size_bytes": 1432992,
           "config_count": 1,
           "parts": 1,
           "protocol": "ss"
@@ -280,7 +264,7 @@
         {
           "name": "ss_4.txt",
           "path": "config/ss/ss_4.txt",
-          "size_bytes": 908224,
+          "size_bytes": 931228,
           "config_count": 1,
           "parts": 4,
           "protocol": "ss"
@@ -288,7 +272,7 @@
         {
           "name": "ss_5.txt",
           "path": "config/ss/ss_5.txt",
-          "size_bytes": 797128,
+          "size_bytes": 802316,
           "config_count": 1,
           "parts": 5,
           "protocol": "ss"
@@ -296,7 +280,7 @@
         {
           "name": "ss_9.txt",
           "path": "config/ss/ss_9.txt",
-          "size_bytes": 840960,
+          "size_bytes": 746636,
           "config_count": 1,
           "parts": 9,
           "protocol": "ss"
@@ -304,7 +288,7 @@
         {
           "name": "ss_8.txt",
           "path": "config/ss/ss_8.txt",
-          "size_bytes": 649820,
+          "size_bytes": 682596,
           "config_count": 1,
           "parts": 8,
           "protocol": "ss"
@@ -312,21 +296,21 @@
         {
           "name": "ss_10.txt",
           "path": "config/ss/ss_10.txt",
-          "size_bytes": 873040,
+          "size_bytes": 878328,
           "config_count": 1,
           "parts": 10,
           "protocol": "ss"
         }
       ],
-      "total_configs": 14,
-      "total_size_bytes": 14179572
+      "total_configs": 15,
+      "total_size_bytes": 14949692
     },
     "trojan": {
       "files": [
         {
           "name": "trojan_4.txt",
           "path": "config/trojan/trojan_4.txt",
-          "size_bytes": 971168,
+          "size_bytes": 957576,
           "config_count": 1,
           "parts": 4,
           "protocol": "trojan"
@@ -334,7 +318,7 @@
         {
           "name": "trojan_5.txt",
           "path": "config/trojan/trojan_5.txt",
-          "size_bytes": 1033252,
+          "size_bytes": 1030040,
           "config_count": 1,
           "parts": 5,
           "protocol": "trojan"
@@ -342,7 +326,7 @@
         {
           "name": "trojan_2.txt",
           "path": "config/trojan/trojan_2.txt",
-          "size_bytes": 1205160,
+          "size_bytes": 1205176,
           "config_count": 1,
           "parts": 2,
           "protocol": "trojan"
@@ -350,7 +334,7 @@
         {
           "name": "trojan_3.txt",
           "path": "config/trojan/trojan_3.txt",
-          "size_bytes": 978128,
+          "size_bytes": 969068,
           "config_count": 1,
           "parts": 3,
           "protocol": "trojan"
@@ -358,7 +342,7 @@
         {
           "name": "trojan_6.txt",
           "path": "config/trojan/trojan_6.txt",
-          "size_bytes": 305144,
+          "size_bytes": 320152,
           "config_count": 1,
           "parts": 6,
           "protocol": "trojan"
@@ -366,21 +350,21 @@
         {
           "name": "trojan_1.txt",
           "path": "config/trojan/trojan_1.txt",
-          "size_bytes": 1074408,
+          "size_bytes": 1049884,
           "config_count": 1,
           "parts": 1,
           "protocol": "trojan"
         }
       ],
       "total_configs": 6,
-      "total_size_bytes": 5567260
+      "total_size_bytes": 5531896
     },
     "vless": {
       "files": [
         {
           "name": "vless_21.txt",
           "path": "config/vless/vless_21.txt",
-          "size_bytes": 1387768,
+          "size_bytes": 1288296,
           "config_count": 1,
           "parts": 21,
           "protocol": "vless"
@@ -388,7 +372,7 @@
         {
           "name": "vless_16.txt",
           "path": "config/vless/vless_16.txt",
-          "size_bytes": 1318844,
+          "size_bytes": 1359976,
           "config_count": 1,
           "parts": 16,
           "protocol": "vless"
@@ -396,7 +380,7 @@
         {
           "name": "vless_22.txt",
           "path": "config/vless/vless_22.txt",
-          "size_bytes": 1197156,
+          "size_bytes": 1334644,
           "config_count": 1,
           "parts": 22,
           "protocol": "vless"
@@ -404,7 +388,7 @@
         {
           "name": "vless_1.txt",
           "path": "config/vless/vless_1.txt",
-          "size_bytes": 1247124,
+          "size_bytes": 1251200,
           "config_count": 1,
           "parts": 1,
           "protocol": "vless"
@@ -412,7 +396,7 @@
         {
           "name": "vless_13.txt",
           "path": "config/vless/vless_13.txt",
-          "size_bytes": 1168496,
+          "size_bytes": 1171324,
           "config_count": 1,
           "parts": 13,
           "protocol": "vless"
@@ -420,7 +404,7 @@
         {
           "name": "vless_12.txt",
           "path": "config/vless/vless_12.txt",
-          "size_bytes": 1357208,
+          "size_bytes": 1301968,
           "config_count": 1,
           "parts": 12,
           "protocol": "vless"
@@ -428,7 +412,7 @@
         {
           "name": "vless_8.txt",
           "path": "config/vless/vless_8.txt",
-          "size_bytes": 1279708,
+          "size_bytes": 1241176,
           "config_count": 1,
           "parts": 8,
           "protocol": "vless"
@@ -436,7 +420,7 @@
         {
           "name": "vless_11.txt",
           "path": "config/vless/vless_11.txt",
-          "size_bytes": 1349588,
+          "size_bytes": 1361472,
           "config_count": 1,
           "parts": 11,
           "protocol": "vless"
@@ -444,7 +428,7 @@
         {
           "name": "vless_2.txt",
           "path": "config/vless/vless_2.txt",
-          "size_bytes": 1417640,
+          "size_bytes": 1394108,
           "config_count": 1,
           "parts": 2,
           "protocol": "vless"
@@ -452,7 +436,7 @@
         {
           "name": "vless_20.txt",
           "path": "config/vless/vless_20.txt",
-          "size_bytes": 1132532,
+          "size_bytes": 1213492,
           "config_count": 1,
           "parts": 20,
           "protocol": "vless"
@@ -460,7 +444,7 @@
         {
           "name": "vless_17.txt",
           "path": "config/vless/vless_17.txt",
-          "size_bytes": 1308612,
+          "size_bytes": 1238464,
           "config_count": 1,
           "parts": 17,
           "protocol": "vless"
@@ -468,7 +452,7 @@
         {
           "name": "vless_6.txt",
           "path": "config/vless/vless_6.txt",
-          "size_bytes": 1427824,
+          "size_bytes": 1446848,
           "config_count": 1,
           "parts": 6,
           "protocol": "vless"
@@ -476,7 +460,7 @@
         {
           "name": "vless_15.txt",
           "path": "config/vless/vless_15.txt",
-          "size_bytes": 1385256,
+          "size_bytes": 1394768,
           "config_count": 1,
           "parts": 15,
           "protocol": "vless"
@@ -484,7 +468,7 @@
         {
           "name": "vless_9.txt",
           "path": "config/vless/vless_9.txt",
-          "size_bytes": 1495136,
+          "size_bytes": 1455008,
           "config_count": 1,
           "parts": 9,
           "protocol": "vless"
@@ -492,7 +476,7 @@
         {
           "name": "vless_4.txt",
           "path": "config/vless/vless_4.txt",
-          "size_bytes": 1361792,
+          "size_bytes": 1365624,
           "config_count": 1,
           "parts": 4,
           "protocol": "vless"
@@ -500,7 +484,7 @@
         {
           "name": "vless_5.txt",
           "path": "config/vless/vless_5.txt",
-          "size_bytes": 1304804,
+          "size_bytes": 1308792,
           "config_count": 1,
           "parts": 5,
           "protocol": "vless"
@@ -508,7 +492,7 @@
         {
           "name": "vless_7.txt",
           "path": "config/vless/vless_7.txt",
-          "size_bytes": 1337884,
+          "size_bytes": 1307560,
           "config_count": 1,
           "parts": 7,
           "protocol": "vless"
@@ -516,7 +500,7 @@
         {
           "name": "vless_14.txt",
           "path": "config/vless/vless_14.txt",
-          "size_bytes": 1363124,
+          "size_bytes": 1341948,
           "config_count": 1,
           "parts": 14,
           "protocol": "vless"
@@ -524,7 +508,7 @@
         {
           "name": "vless_10.txt",
           "path": "config/vless/vless_10.txt",
-          "size_bytes": 1423612,
+          "size_bytes": 1464128,
           "config_count": 1,
           "parts": 10,
           "protocol": "vless"
@@ -532,7 +516,7 @@
         {
           "name": "vless_23.txt",
           "path": "config/vless/vless_23.txt",
-          "size_bytes": 332420,
+          "size_bytes": 1005792,
           "config_count": 1,
           "parts": 23,
           "protocol": "vless"
@@ -540,7 +524,7 @@
         {
           "name": "vless_3.txt",
           "path": "config/vless/vless_3.txt",
-          "size_bytes": 1362708,
+          "size_bytes": 1347836,
           "config_count": 1,
           "parts": 3,
           "protocol": "vless"
@@ -548,7 +532,7 @@
         {
           "name": "vless_19.txt",
           "path": "config/vless/vless_19.txt",
-          "size_bytes": 1292840,
+          "size_bytes": 1237068,
           "config_count": 1,
           "parts": 19,
           "protocol": "vless"
@@ -556,21 +540,21 @@
         {
           "name": "vless_18.txt",
           "path": "config/vless/vless_18.txt",
-          "size_bytes": 1314492,
+          "size_bytes": 1353484,
           "config_count": 1,
           "parts": 18,
           "protocol": "vless"
         }
       ],
       "total_configs": 23,
-      "total_size_bytes": 29566568
+      "total_size_bytes": 30184976
     },
     "vmess": {
       "files": [
         {
           "name": "vmess_9.txt",
           "path": "config/vmess/vmess_9.txt",
-          "size_bytes": 2115968,
+          "size_bytes": 2051084,
           "config_count": 1,
           "parts": 9,
           "protocol": "vmess"
@@ -578,7 +562,7 @@
         {
           "name": "vmess_2.txt",
           "path": "config/vmess/vmess_2.txt",
-          "size_bytes": 2145932,
+          "size_bytes": 2146212,
           "config_count": 1,
           "parts": 2,
           "protocol": "vmess"
@@ -586,7 +570,7 @@
         {
           "name": "vmess_5.txt",
           "path": "config/vmess/vmess_5.txt",
-          "size_bytes": 2182672,
+          "size_bytes": 2131044,
           "config_count": 1,
           "parts": 5,
           "protocol": "vmess"
@@ -594,7 +578,7 @@
         {
           "name": "vmess_8.txt",
           "path": "config/vmess/vmess_8.txt",
-          "size_bytes": 2003460,
+          "size_bytes": 2017248,
           "config_count": 1,
           "parts": 8,
           "protocol": "vmess"
@@ -602,7 +586,7 @@
         {
           "name": "vmess_7.txt",
           "path": "config/vmess/vmess_7.txt",
-          "size_bytes": 2102708,
+          "size_bytes": 2160564,
           "config_count": 1,
           "parts": 7,
           "protocol": "vmess"
@@ -610,7 +594,7 @@
         {
           "name": "vmess_10.txt",
           "path": "config/vmess/vmess_10.txt",
-          "size_bytes": 677336,
+          "size_bytes": 1693584,
           "config_count": 1,
           "parts": 10,
           "protocol": "vmess"
@@ -618,7 +602,7 @@
         {
           "name": "vmess_1.txt",
           "path": "config/vmess/vmess_1.txt",
-          "size_bytes": 2591528,
+          "size_bytes": 2602936,
           "config_count": 1,
           "parts": 1,
           "protocol": "vmess"
@@ -626,7 +610,7 @@
         {
           "name": "vmess_6.txt",
           "path": "config/vmess/vmess_6.txt",
-          "size_bytes": 2200364,
+          "size_bytes": 2218948,
           "config_count": 1,
           "parts": 6,
           "protocol": "vmess"
@@ -634,7 +618,7 @@
         {
           "name": "vmess_3.txt",
           "path": "config/vmess/vmess_3.txt",
-          "size_bytes": 1714132,
+          "size_bytes": 1745168,
           "config_count": 1,
           "parts": 3,
           "protocol": "vmess"
@@ -642,14 +626,14 @@
         {
           "name": "vmess_4.txt",
           "path": "config/vmess/vmess_4.txt",
-          "size_bytes": 2143660,
+          "size_bytes": 2087612,
           "config_count": 1,
           "parts": 4,
           "protocol": "vmess"
         }
       ],
       "total_configs": 10,
-      "total_size_bytes": 19877760
+      "total_size_bytes": 20854400
     },
     "wireguard": {
       "files": [
@@ -667,8 +651,8 @@
     }
   },
   "summary": {
-    "total_configs": 77,
-    "total_files": 77,
-    "total_size_bytes": 98040464
+    "total_configs": 75,
+    "total_files": 75,
+    "total_size_bytes": 100038068
   }
 }
